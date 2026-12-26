@@ -66,40 +66,40 @@ The global People & HR Analytics market is estimated at **$5.3 billion to $7.8 b
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   Apache-2.0 enterprise data exploration and BI platform featuring 40+ interactive chart types, Row-Level Security (RLS) for department managers, SQL Lab, and executive HR dashboards.
 
-- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   AGPL-3.0 self-service BI and reporting platform enabling HR business partners to build drill-through headcount, attrition, and recruiting funnel dashboards without writing SQL.
 
-- **[Airbyte (`airbytehq/airbyte`)](https://github.com/airbytehq/airbyte)** [![GitHub stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers)  
+- **[Airbyte (`airbytehq/airbyte`)](https://github.com/airbytehq/airbyte)** [![GitHub_Stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers)  
   ELv2 / MIT open-source ELT platform syncing incremental data from BambooHR, Workday, Greenhouse, Lever, Gusto, and ADP into PostgreSQL, Snowflake, or DuckDB for unified HR reporting.
 
-- **[Cube (`cube-js/cube`)](https://github.com/cube-js/cube)** [![GitHub stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
+- **[Cube (`cube-js/cube`)](https://github.com/cube-js/cube)** [![GitHub_Stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
   Apache-2.0 universal semantic layer for people analytics, providing governed metric definitions (headcount, attrition, eNPS) and pre-aggregations across BI tools.
 
-- **[Formbricks (`formbricks/formbricks`)](https://github.com/formbricks/formbricks)** [![GitHub stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
+- **[Formbricks (`formbricks/formbricks`)](https://github.com/formbricks/formbricks)** [![GitHub_Stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
   AGPL-3.0 modern open-source experience and survey platform (Culture Amp / Peakon pulse alternative) supporting anonymous eNPS, onboarding, and exit surveys with automated analytics.
 
-- **[Frappe HR (`frappe/hrms`) & Frappe Insights (`frappe/insights`)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR (`frappe/hrms`) & Frappe Insights (`frappe/insights`)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   GPL-3.0 / AGPL-3.0 100% open-source HR suite paired with Frappe Insights BI offering interactive org charts, recruitment funnel analytics, attendance heatmaps, and payroll reports.
 
-- **[Evidence (`evidence-dev/evidence`)](https://github.com/evidence-dev/evidence)** [![GitHub stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
+- **[Evidence (`evidence-dev/evidence`)](https://github.com/evidence-dev/evidence)** [![GitHub_Stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
   MIT-licensed code-driven BI tool allowing people-analytics teams to build version-controlled, markdown-based executive HR reports powered by SQL.
 
-- **[Lightdash (`lightdash/lightdash`)](https://github.com/lightdash/lightdash)** [![GitHub stars](https://img.shields.io/github/stars/lightdash/lightdash?style=social&color=white)](https://github.com/lightdash/lightdash/stargazers)  
+- **[Lightdash (`lightdash/lightdash`)](https://github.com/lightdash/lightdash)** [![GitHub_Stars](https://img.shields.io/github/stars/lightdash/lightdash?style=social&color=white)](https://github.com/lightdash/lightdash/stargazers)  
   MIT-licensed open-source Looker alternative built natively on dbt allowing people-analytics engineers to define governed HR metrics in YAML and expose self-service dashboards.
 
-- **[dlt - data load tool (`dlt-hub/dlt`)](https://github.com/dlt-hub/dlt)** [![GitHub stars](https://img.shields.io/github/stars/dlt-hub/dlt?style=social&color=white)](https://github.com/dlt-hub/dlt/stargazers)  
+- **[dlt - data load tool (`dlt-hub/dlt`)](https://github.com/dlt-hub/dlt)** [![GitHub_Stars](https://img.shields.io/github/stars/dlt-hub/dlt?style=social&color=white)](https://github.com/dlt-hub/dlt/stargazers)  
   Apache-2.0 lightweight Python ELT library enabling people-analytics teams to ingest HRIS, ATS, and survey APIs with automatic schema evolution and state tracking.
 
-- **[LimeSurvey (`LimeSurvey/LimeSurvey`)](https://github.com/LimeSurvey/LimeSurvey)** [![GitHub stars](https://img.shields.io/github/stars/LimeSurvey/LimeSurvey?style=social&color=white)](https://github.com/LimeSurvey/LimeSurvey/stargazers)  
+- **[LimeSurvey (`LimeSurvey/LimeSurvey`)](https://github.com/LimeSurvey/LimeSurvey)** [![GitHub_Stars](https://img.shields.io/github/stars/LimeSurvey/LimeSurvey?style=social&color=white)](https://github.com/LimeSurvey/LimeSurvey/stargazers)  
   GPL-2.0 enterprise-proven open-source survey and statistical analysis suite used for large-scale 360-degree feedback, employee engagement, and organizational climate studies.
 
-- **[Horilla HR (`horilla-opensource/horilla`)](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+- **[Horilla HR (`horilla-opensource/horilla`)](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
   LGPL-2.1 self-hosted Django HRMS featuring built-in HR analytics dashboards tracking recruitment pipelines, employee turnover, leave patterns, attendance, and performance OKRs.
 
-- **[d3-org-chart (`bumbeishvili/org-chart`)](https://github.com/bumbeishvili/org-chart)** [![GitHub stars](https://img.shields.io/github/stars/bumbeishvili/org-chart?style=social&color=white)](https://github.com/bumbeishvili/org-chart/stargazers)  
+- **[d3-org-chart (`bumbeishvili/org-chart`)](https://github.com/bumbeishvili/org-chart)** [![GitHub_Stars](https://img.shields.io/github/stars/bumbeishvili/org-chart?style=social&color=white)](https://github.com/bumbeishvili/org-chart/stargazers)  
   MIT-licensed highly customizable D3.js organizational chart library for building interactive, searchable, and dynamic reporting hierarchies.
 
 
